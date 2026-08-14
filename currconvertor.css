@@ -1,0 +1,59 @@
+body{
+     background-image:url("curr.png");
+     background-size:cover;
+     background-repeat:no-repeat;
+    background-color: #f4e4ba;
+}
+form{
+    text-align: center;
+    background-color: rgb(88, 140, 60);
+    height: 430px;
+    width:350px;
+    align-content: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left:590px;
+    margin-top: 190px;
+    border-radius: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+form select,button,input{
+    width: 100%;
+    border:none;
+    outline: none;
+}.btn{
+    height: 50px;
+    border-radius: 10px;
+    background-color: darkgrey;
+    color: rgb(88, 140, 60);
+    font-size:30px;
+}
+.btn:hover{
+    background-color: gray;
+    color:darkgreen
+}
+.btn:active{
+    background-color: rgb(67, 66, 66);
+    color:darkgreen
+}
+.input{
+    background-color: darkgrey;
+    height:50px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.select-container{
+    display: flex;
+    background-color: rgb(227, 0, 0);
+    border-radius: 10px;
+}
+.msg{
+    margin:10px;
+    font-size: 20px;
+}
